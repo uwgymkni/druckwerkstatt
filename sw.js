@@ -1,7 +1,7 @@
 // Druckwerkstatt: alles beim ersten Besuch speichern, danach läuft die App auch ohne WLAN.
 // Der Film wird in Stücken (Range) aus dem Speicher geliefert, das braucht Safari für Videos.
-const CACHE = 'druckwerkstatt-f45cee14f6';
-const FILES = ['./', './index.html', './app.js?v=f45cee14f6', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
+const CACHE = 'druckwerkstatt-163ad162e0';
+const FILES = ['./', './index.html', './app.js?v=163ad162e0', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
   // Programm muss rein, der Film ist ein Bonus: klappt er nicht, kommt er weiter übers Netz
